@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24" fill="none">
+  <defs>
+    <linearGradient id="div-grad-dark" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B557A" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#3B557A" stop-opacity="0.75"/>
+      <stop offset="47%" stop-color="#E2B94B" stop-opacity="0.85"/>
+      <stop offset="53%" stop-color="#E2B94B" stop-opacity="0.85"/>
+      <stop offset="82%" stop-color="#3B557A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#3B557A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="12" x2="578" y2="12" stroke="url(#div-grad-dark)" stroke-width="1.2"/>
+  <line x1="622" y1="12" x2="1180" y2="12" stroke="url(#div-grad-dark)" stroke-width="1.2"/>
+  <!-- Geometric Magnifying Lens & Crosshair Emblem -->
+  <circle cx="599" cy="11" r="6.2" fill="#131A24" stroke="#E2B94B" stroke-width="1.6"/>
+  <line x1="603.5" y1="15.5" x2="609" y2="21" stroke="#E2B94B" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M599 7.8 L600.4 10.6 L602.2 11 L600.4 11.4 L599 14.2 L597.6 11.4 L595.8 11 L597.6 10.6 Z" fill="#58A6FF"/>
+</svg>
